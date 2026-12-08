@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Campus Cycle's Saturday repair clinic: checks, small repairs and full bicycle services.">
+  <title>Saturday Repair Clinic | Campus Cycle</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-content">
+      <a class="brand" href="#top" aria-label="Campus Cycle home"><span class="brand-flower">✳</span><span>Campus<span class="green">Cycle</span><small>YOUR BIKE. OUR CAMPUS.</small></span></a>
+      <nav aria-label="Main navigation"><a href="#about">About</a><a href="#prices">Prices</a><a class="nav-cta" href="#book">Book a slot</a></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow"><span class="status-dot"></span> SATURDAY REPAIR CLINIC</p>
+          <h1 id="hero-heading">Good bikes.<br><em>Better</em><br>Saturdays.</h1>
+          <p class="hero-intro">Our Saturday repair clinic gets your bicycle checked, fixed and ready for the next ride—without the fuss.</p>
+          <div class="hero-facts">
+            <div class="fact"><span class="fact-icon" aria-hidden="true">◷</span><div><strong>Every Saturday</strong><span>15:00–17:00</span></div></div>
+            <div class="fact"><span class="fact-icon" aria-hidden="true">⌖</span><div><strong>Workshop B</strong><span>Student Centre</span></div></div>
+          </div>
+          <a class="pill-button" href="#book">Find your slot <span aria-hidden="true">↗</span></a>
+          <p class="subnote">Four half-hour time slots · Bring your own bike</p>
+        </div>
+        <div class="visual-wrapper">
+          <div class="hero-image"><img src="images/bicycle.png" width="900" height="900" alt="Illustration of a green city bicycle with a basket, ready for a repair check"><div class="round-label" aria-hidden="true">KEEP<br>ROLLING<br>↗</div></div>
+          <p class="image-caption">A little maintenance goes a long way. / 01</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="strapline" id="about" aria-label="About the clinic">
+      <div class="container strapline-inner"><span class="eyebrow">01 / THE CLINIC</span><p>Flat tyre? Squeaky brakes? Or just due for a check? <strong>We've got you.</strong></p><span class="asterisk" aria-hidden="true">✳</span></div>
+    </section>
+
+    <section class="prices" id="prices" aria-labelledby="prices-heading">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">02 / SIMPLE & STRAIGHTFORWARD</p><h2 id="prices-heading">Your ride, <em>your call.</em></h2></div><p>No surprises. Pick the service you need, then add any small repairs.</p></div>
+        <div class="price-grid">
+          <article class="price-card"><div class="price-type">01 — CHECK <span>↗</span></div><p class="amount">EUR 10</p><h3>A bicycle check</h3><p>A quick once-over to make sure your bike is road-ready.</p></article>
+          <article class="price-card"><div class="price-type">02 — REPAIR <span>↗</span></div><p class="amount">EUR 5 <small>/ each</small></p><h3>Each small repair</h3><p>Little fixes that make your everyday rides easier.</p></article>
+          <article class="price-card dark"><div class="price-type">03 — FULL SERVICE <span>↗</span></div><p class="amount">EUR 45</p><h3>A full service</h3><p>Give your trusty two-wheeler the attention it deserves.</p></article>
+        </div>
+
+        <section class="estimate" aria-labelledby="estimate-heading">
+          <div class="estimate-copy"><p class="eyebrow">KNOW BEFORE YOU GO</p><h3 id="estimate-heading">Estimate your <em>price.</em></h3><p>Select your service and the number of small repairs for an instant estimate.</p></div>
+          <div class="estimate-controls">
+            <div class="field"><label for="service">Service</label><select id="service"><option value="10">A check</option><option value="0">Small repair(s) only — EUR 5 each</option><option value="45">A full service</option></select></div>
+            <div class="field"><label for="repairs">Number of small repairs</label><input id="repairs" type="number" min="0" step="1" value="0"></div>
+            <div class="estimate-result"><span>YOUR ESTIMATED TOTAL</span><output id="total" for="service repairs">EUR 10</output></div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="booking-section" id="book" aria-labelledby="booking-heading">
+      <div class="container booking-grid">
+        <div class="booking-copy"><p class="eyebrow">03 / COME ON BY</p><h2 id="booking-heading">Make room for <em>a smoother ride.</em></h2><p>Choose a Saturday afternoon time slot to plan your visit. Each slot is 30 minutes long.</p><div class="location"><span class="pin" aria-hidden="true">⌖</span><div><strong>Workshop B, Student Centre</strong><span>Saturday, 15:00 to 17:00</span></div></div><p class="disclaimer">This page is a demo: it cannot send or save a booking.</p></div>
+        <div class="booking-card"><p class="eyebrow">SATURDAY CLINIC / BOOKING REQUEST</p><h3>Pick your spot.</h3>
+          <form id="booking">
+            <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="e.g. Alex" autocomplete="name" required></div>
+            <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+            <div class="field"><label for="booking-service">Service needed</label><select id="booking-service" name="service" required><option value="check">A bicycle check</option><option value="small-repairs">Small repair(s)</option><option value="full-service">A full service</option></select></div>
+            <div class="field"><label for="slot">Time slot</label><select id="slot" name="slot" required><option>15:00</option><option>15:30</option><option>16:00</option><option>16:30</option></select></div>
+            <button class="book-button" type="submit">Book this slot <span aria-hidden="true">↗</span></button>
+          </form>
+          <p id="message" role="status" aria-live="polite"></p>
+          <p class="form-note">No payment is taken on this page.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-content"><div><strong>Campus<span>Cycle</span> ✳</strong><p>Keep the city moving, one bike at a time.</p></div><div class="footer-right"><a href="#top">Back to top ↑</a><p>Personal code: <strong>BW-R9VT</strong></p></div></div></footer>
+</body>
+</html>
